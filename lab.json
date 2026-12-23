@@ -1,0 +1,15 @@
+{
+  "id": "english-lab",
+  "repo": "english-lab",
+  "name": "English",
+  "shortName": "English",
+  "title": "English: story lessons for ages 8 to 12 | Learn with Famza",
+  "description": "English told as a story for ages 8 to 12: words, sentences, reading and writing. It builds the ideas children meet later at IGCSE and O Level.",
+  "about": "English is a set of story lessons for children aged 8 to 12. In the hill town of Lafzabad, children solve cases about muddled signs, smudged scripts and faded letters. They practise words, sentences, close reading, writing and speaking. It builds the ideas children meet later at IGCSE and O Level.",
+  "icon": "📮",
+  "themeColour": "#b8433a",
+  "offline": true,
+  "notes": [
+    "Writing and speaking tasks are done on paper or aloud. The app does not mark them."
+  ]
+}
