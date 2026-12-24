@@ -57,7 +57,7 @@ NEXT.episode({
     {who:'rayyan',face:'smug',say:'To say what already happened I use the past tense. Most verbs add -ed, and some change, like go and went.'}
   ],
   why:[
-    {q:'But WHY is it not "goed"?',a:'Some very common verbs kept their own old past shape: go, went. "Goed" is a clever guess, just not the English one.'},
+    {q:'But WHY is it not "goed"?',a:'Some very common verbs have an odd past shape. Went even came from another old verb, wend. "Goed" is a clever guess, just not the English one.'},
     {q:'But WHY did sparrows take tiles?',a:'Sparrows build nests from straw, twigs and feathers, and sometimes odd bits too. In our story, these ones liked light painted tiles.'}
   ],
   turn:[
