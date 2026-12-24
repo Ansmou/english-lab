@@ -73,7 +73,7 @@ NEXT.episode({
     {c:'effect-words',q:'Which sentence helps you HEAR a busy street?',opts:['Horns blared and bells jangled.',{t:'The street was extremely pleasant.',m:'effect-long'},{t:'We got to the street at 5 o’clock.',m:'effect-fact'}],a:0,why:'Blared and jangled are sound words. A long word or a time does not let us hear the street.',hint:'Look for words that make a noise.'}
   ],
   recall:[
-    {c:'shade-strength',q:'Which is the strongest way to eat?',opts:['devour',{t:'nibble',m:'shade-order'},{t:'eat',m:'shade-same'}],a:0,why:'Devour means eating something up fast and hungrily. Nibble is the softest of the four.',hint:'Think of the goat and the mint.'},
+    {c:'shade-strength',q:'Which is the strongest way to eat?',opts:['devour',{t:'nibble',m:'shade-order'},{t:'eat',m:'shade-same'}],a:0,why:'Devour means eating something up fast and hungrily. Nibble is the softest of these.',hint:'Think of the goat and the mint.'},
     {type:'fill',c:'shade-synonym',q:'A word that means nearly the same as another is a ___.',bank:['synonym',{t:'opposite',m:'shade-opposite'},'sentence'],a:'synonym',why:'A synonym means nearly the same. An opposite means something different.',hint:'Nibble and devour both mean eat.'},
     {c:'adj-describe',q:'In "the hot, crowded bazaar" which words are adjectives?',opts:['hot and crowded, they describe it',{t:'bazaar, it is a place',m:'adj-isnoun'},{t:'crowded, it is a doing word',m:'adj-isverb'}],a:0,why:'Hot and crowded describe the bazaar. Bazaar is a noun, and crowded does not show an action here.',hint:'Which words describe the bazaar?'}
   ],

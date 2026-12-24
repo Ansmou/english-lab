@@ -53,7 +53,7 @@ NEXT.episode({
     {who:'narrator',holds:{mehru:'stamp'},say:'Thump, thump, thump, thump. Mehru Apa\'s Full-Stop Stamp puts a {{fullstop|full stop}} at the end of each of the four. Each one already starts with a capital letter.'},
     {who:'kaghaz',face:'worry',say:'Please do not stamp me. I am not finished sleeping.'},
     {who:'mehru',face:'smug',say:'A full stop finishes a sentence, Kaghaz, not a goat.'},
-    {who:'narrator',say:'The tailor\'s new notice: "The tailor sews shirts. Bring your cloth on any day." Two full sentences, with their capitals and their full stops.'},
+    {who:'narrator',say:'The tailor\'s new notice: "The tailor sews shirts. You can bring your cloth on any day." Two full sentences, with their capitals and their full stops.'},
     {who:'narrator',say:'Behind the sign, a twig is stuck in the tile clip where the S and H went missing.'},
     {who:'rayyan',face:'wow',say:'Suspect: a tree?'},
     {who:'kaghaz',face:'smug',say:'It wasn\'t Kaghaz. I do not climb signs.'},

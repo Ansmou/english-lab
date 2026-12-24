@@ -78,7 +78,7 @@ NEXT.episode({
   ],
   recall:[
     {type:'fill',c:'join-meaning',q:'The studio was cold ___ Sabeen wore a sweater.',bank:['so',{t:'because',m:'join-becauseso'},{t:'but',m:'join-butnocontrast'}],a:'so',why:'The cold is the reason and wearing a sweater is the result, so "so" fits.',hint:'Which idea is the result?'},
-    {c:'end-voice',q:'Reading "Are you listening?" on air, what does your voice do at the end?',opts:['It goes up, because you are asking',{t:'It stays flat: marks change nothing',m:'end-flat'},{t:'It shouts, like every sentence',m:'end-bangall'}],a:0,why:'At a question mark the voice goes up, like asking.',hint:'Say it aloud. Where does your voice go?'},
+    {c:'end-voice',q:'Reading "Are you listening?" on air, what does your voice do at the end?',opts:['It goes up, because you are asking',{t:'It stays flat: marks change nothing',m:'end-flat'},{t:'It shouts, like every sentence',m:'end-bangall'}],a:0,why:'In a yes-or-no question like this one, the voice goes up.',hint:'Say it aloud. Where does your voice go?'},
     {c:'speech-marks',q:'Which is written correctly?',opts:['"Thank you," said Mehru Apa.',{t:'"Thank you, said Mehru Apa."',m:'speech-round-said'},{t:'"Thank you," Said Mehru Apa.',m:'speech-capsaid'}],a:0,why:'The marks go round the spoken words only. After them, "said" starts with a small letter.',hint:'Which words did she actually say?'}
   ],
   gadget:{id:'golden-microphone',name:'Golden Microphone',line:'Speak slowly, look up, give a reason. Sabeen polishes it every Friday.'},
